@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://krishnaadvani.github.io/sitemap.xml

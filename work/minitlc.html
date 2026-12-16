@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MiniTLC: a portable thin-layer chromatography prototype | Krishna Advani</title>
+<meta name="description" content="An undergraduate project by Krishna Advani: designing and iterating a portable, motor-driven thin-layer chromatography platform, from cardboard mock-up to a salvaged CD-drive actuator.">
+<link rel="canonical" href="https://krishnaadvani.github.io/work/minitlc.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="MiniTLC: a portable thin-layer chromatography prototype | Krishna Advani">
+<meta property="og:description" content="An undergraduate project by Krishna Advani: designing and iterating a portable, motor-driven thin-layer chromatography platform, from cardboard mock-up to a salvaged CD-drive actuator.">
+<meta property="og:url" content="https://krishnaadvani.github.io/work/minitlc.html">
+<meta property="og:image" content="https://krishnaadvani.github.io/assets/img/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#005B46">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/source-serif-4-opsz32-400-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/ibm-plex-sans-normal-400-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap"><a class="brand" href="../index.html"><img src="../assets/img/krad.svg" alt="KRAD." width="72" height="20"><span class="brand-name">Krishna Advani</span></a><nav class="nav" aria-label="Main"><ul><li><a href="../work/index.html" aria-current="page">Work</a></li><li><a href="../index.html#research">Research</a></li><li><a href="../about.html">About</a></li><li><a href="../cv.html">CV</a></li><li class="nav-contact"><a href="../index.html#contact">Contact</a></li></ul></nav></div></header>
+<main id="main">
+<article>
+  <header class="case-head">
+    <div class="wrap">
+      <p class="crumbs"><a href="index.html">Work</a> / Bachelor&rsquo;s research project</p>
+      <h1>MiniTLC: a portable thin-layer chromatography prototype</h1>
+      <p class="lead">I set out to shrink a benchtop lab technique into a portable, motor-driven device.</p>
+      <p class="lead-2">The 3D-printed drive I designed kept stalling. I replaced it with the sled mechanism from an old CD drive, and that moved the plate smoothly.</p>
+      <dl class="facts">
+        <div><dt>Where</dt><dd>MIT-ADT University, Pune</dd></div>
+        <div><dt>When</dt><dd>June 2024 to December 2025</dd></div>
+        <div><dt>Role</dt><dd>Individual research project</dd></div>
+        <div><dt>Status</dt><dd>Working motion prototype</dd></div>
+      </dl>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="prose">
+      <h2>The problem</h2>
+      <p>Thin-layer chromatography (TLC) is a cheap, widely used way to separate and identify compounds in a mixture, but it normally needs glass chambers and a lab bench. A portable version could be useful for field checks and in places without a lab. Most simplified portable formats I read about had no controlled plate movement, which is what this project focused on.</p>
+    </div>
+
+    <div class="prose">
+      <h2>Five iterations</h2>
+      <p>The device changed a lot between the first mock-up and the version that worked. Each step below says what I was trying to do, what got in the way and what I changed.</p>
+    </div>
+
+    <ol class="iters">
+      <li class="iter">
+        <div class="iter-text">
+          <p class="label">Iteration 01</p>
+          <h3>Cardboard mock-up</h3>
+          <dl>
+            <dt>Aim</dt><dd>Work out where the chamber, tray and movement assembly would sit before spending time in CAD.</dd>
+            <dt>Result</dt><dd>A layout to build the CAD model around.</dd>
+          </dl>
+        </div>
+        <figure class="plate"><div class="pic"><img src="../assets/img/minitlc-cardboard-mockup.webp" width="514" height="557" alt="Cardboard and paper mock-up of the device, showing where the chamber, tray and movement assembly would sit" loading="lazy" decoding="async"></div></figure>
+      </li>
+      <li class="iter">
+        <div class="iter-text">
+          <p class="label">Iteration 02</p>
+          <h3>CAD frame</h3>
+          <dl>
+            <dt>Aim</dt><dd>Turn the mock-up into a printable structure.</dd>
+            <dt>Change</dt><dd>A first prototype in AutoCAD, then a Fusion skeleton that could hold several plates.</dd>
+          </dl>
+        </div>
+        <figure class="plate"><div class="pic"><img src="../assets/img/minitlc-cad-versions.webp" width="749" height="439" alt="Two CAD frames: version 1 drawn in AutoCAD, and version 2 in Fusion, a skeleton for fitting several plates" loading="lazy" decoding="async"></div></figure>
+      </li>
+      <li class="iter">
+        <div class="iter-text">
+          <p class="label">Iteration 03</p>
+          <h3>Motor control, simulated first</h3>
+          <dl>
+            <dt>Aim</dt><dd>Check the control logic before building hardware.</dd>
+            <dt>Change</dt><dd>An Arduino Uno and motor driver in TinkerCad, running a DC motor forwards and backwards with PWM.</dd>
+            <dt>Result</dt><dd>The control logic worked in simulation.</dd>
+          </dl>
+        </div>
+        <figure class="plate"><div class="pic"><img src="../assets/img/minitlc-tinkercad-circuit.webp" width="1045" height="759" alt="TinkerCad circuit with an Arduino Uno, two DC motors, a motor driver and a 9 volt battery" loading="lazy" decoding="async"></div></figure>
+      </li>
+      <li class="iter">
+        <div class="iter-text">
+          <p class="label">Iteration 04</p>
+          <h3>3D-printed rack and pinion</h3>
+          <dl>
+            <dt>Aim</dt><dd>Turn motor rotation into straight-line movement of the plate tray.</dd>
+            <dt>Problem</dt><dd>Friction made the motors stall. The small motors lacked the torque to push the tray consistently. The gears drifted out of alignment, and the printed parts struggled at load-bearing points.</dd>
+            <dt>Change</dt><dd>New gear ratios, moved motors and a reinforced structure.</dd>
+            <dt>Result</dt><dd>Better, but the design still needed more torque than a compact, portable device could supply.</dd>
+          </dl>
+        </div>
+        <div class="iter-figs">
+          <figure class="plate"><div class="pic"><img src="../assets/img/minitlc-printed-parts.webp" width="382" height="371" alt="3D-printed black PLA gears, rack and tray frame laid out on a table" loading="lazy" decoding="async"></div></figure>
+          <figure class="plate"><div class="pic"><img src="../assets/img/minitlc-printed-tray.webp" width="452" height="374" alt="Printed tray on a rack with an Arduino and wiring beside it" loading="lazy" decoding="async"></div></figure>
+        </div>
+      </li>
+      <li class="iter">
+        <div class="iter-text">
+          <p class="label">Iteration 05</p>
+          <h3>A CD-drive mechanism</h3>
+          <dl>
+            <dt>Aim</dt><dd>Smooth, low-power linear motion without a custom gear train.</dd>
+            <dt>Change</dt><dd>A CD drive already contains a small motorised sled built for accurate straight-line movement. I took one from a discarded computer and adapted it to carry the tray.</dd>
+            <dt>Result</dt><dd>The tray moved smoothly with little vibration and much lower power needs. Single-motor and dual-motor operation both worked with a higher-capacity battery pack.</dd>
+          </dl>
+        </div>
+        <div class="iter-figs">
+          <figure class="plate"><div class="pic"><img src="../assets/img/minitlc-cd-mechanism.webp" width="515" height="676" alt="Close-up of the sled and lead screw inside a salvaged CD drive, held in a hand" loading="lazy" decoding="async"></div></figure>
+          <figure class="plate"><div class="pic"><img src="../assets/img/minitlc-cd-sled.webp" width="480" height="848" alt="CD drive tray connected to an Arduino and a battery on a bench" loading="lazy" decoding="async"></div></figure>
+        </div>
+      </li>
+    </ol>
+
+    <div class="prose">
+      <h2>Where it stands</h2>
+      <p>The prototype shows that the plate can be moved reliably in a compact unit.</p>
+      <ul>
+        <li><strong>Working.</strong> The motor-driven tray on the CD-drive sled, controlled by an Arduino.</li>
+        <li><strong>Designed for, not built.</strong> A lead-screw mechanism for controlled solvent delivery, and a camera with OpenCV-based spot detection to read the plate automatically.</li>
+      </ul>
+      <p>The project has passed to junior students at MIT-ADT to continue.</p>
+
+      <h2>Engineering lessons</h2>
+      <ol>
+        <li>Simulation told me the control logic worked. Only building it showed the real limits, which were friction and torque.</li>
+        <li>Several rounds of gear changes didn&rsquo;t fix a design that needed more torque than it could have. A cheap, existing mechanism did.</li>
+      </ol>
+    </div>
+
+    <p class="meta">Photos and figures from my project report, 2025.</p>
+
+    <nav class="next-prev" aria-label="More projects">
+      <a href="nanopillar-nuclei.html">&larr; Previous: nuclei on nanopillars</a>
+      <a href="myelopathy-hand-station.html">Next: myelopathy hand station &rarr;</a>
+    </nav>
+  </div>
+</article>
+</main>
+<footer class="site-foot"><div class="wrap"><div class="foot-id"><img src="../assets/img/krad.svg" alt="KRAD." width="58" height="16"><p>&copy; 2026 Krishna Advani. Drawings marked &ldquo;schematic&rdquo; explain a method. They are not data.</p></div><ul><li><a href="mailto:KRISHNAS003@e.ntu.edu.sg">Email</a></li><li><a href="https://www.linkedin.com/in/krishna-advani-7759a2257" rel="me">LinkedIn</a></li><li><a href="https://github.com/krishnaadvani" rel="me">GitHub</a></li><li><a href="../cv.html">CV</a></li></ul></div></footer>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>

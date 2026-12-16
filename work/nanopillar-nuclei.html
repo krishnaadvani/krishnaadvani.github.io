@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How cell nuclei deform on nanopillars | Krishna Advani</title>
+<meta name="description" content="An ongoing NTU research project by Krishna Advani: confocal image analysis and COMSOL modelling of cell nuclei deforming on 2 micrometre nanopillars.">
+<link rel="canonical" href="https://krishnaadvani.github.io/work/nanopillar-nuclei.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How cell nuclei deform on nanopillars | Krishna Advani">
+<meta property="og:description" content="An ongoing NTU research project by Krishna Advani: confocal image analysis and COMSOL modelling of cell nuclei deforming on 2 micrometre nanopillars.">
+<meta property="og:url" content="https://krishnaadvani.github.io/work/nanopillar-nuclei.html">
+<meta property="og:image" content="https://krishnaadvani.github.io/assets/img/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#005B46">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/source-serif-4-opsz32-400-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/ibm-plex-sans-normal-400-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap"><a class="brand" href="../index.html"><img src="../assets/img/krad.svg" alt="KRAD." width="72" height="20"><span class="brand-name">Krishna Advani</span></a><nav class="nav" aria-label="Main"><ul><li><a href="../work/index.html" aria-current="page">Work</a></li><li><a href="../index.html#research">Research</a></li><li><a href="../about.html">About</a></li><li><a href="../cv.html">CV</a></li><li class="nav-contact"><a href="../index.html#contact">Contact</a></li></ul></nav></div></header>
+<main id="main">
+<article>
+  <header class="case-head">
+    <div class="wrap">
+      <p class="crumbs"><a href="index.html">Work</a> / Master&rsquo;s research project</p>
+      <h1>How cell nuclei deform on nanopillars</h1>
+      <p class="lead">I&rsquo;m measuring how cell nuclei bend around tiny pillars in confocal images, and building a model of that deformation.</p>
+      <p class="lead-2">The longer aim is a mechanical model that can tell senescent and normal cells apart by how their nuclei deform.</p>
+      <dl class="facts">
+        <div><dt>Where</dt><dd>Nanyang Technological University, Singapore</dd></div>
+        <div><dt>When</dt><dd>November 2026 to now</dd></div>
+        <div><dt>Role</dt><dd>MSc research project</dd></div>
+        <div><dt>Status</dt><dd>In progress. Image analysis and model setup under way.</dd></div>
+      </dl>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="prose">
+      <h2>The idea</h2>
+      <p>When a cell sits on an array of very small pillars, its nucleus sinks between them and changes shape. How far it deforms depends in part on the nucleus&rsquo;s own mechanical properties. That makes deformation a possible readout of cell state, measured from images.</p>
+    </div>
+
+    <figure class="plate wide-fig">
+      <span class="reg tl" aria-hidden="true"></span><span class="reg tr" aria-hidden="true"></span><span class="reg bl" aria-hidden="true"></span><span class="reg br" aria-hidden="true"></span>
+      <div class="plate-head"><span><b>Fig. 1</b> &nbsp;What is measured and modelled</span><span class="schematic-note">SCHEMATIC &middot; FOR CONCEPT ONLY</span></div>
+            <div class="grid pad"><svg class="svg-art" viewBox="0 0 600 300" role="img" aria-labelledby="nf-t nf-d" xmlns="http://www.w3.org/2000/svg"><title id="nf-t">Schematic of a cell nucleus deforming on nanopillars</title><desc id="nf-d">Three panels. A: a nucleus resting on an array of pillars, bending between them. B: the same with centrifugal force and an oxidative stress agent added. C: the nucleus drawn as a meshed elastic body pressed onto rigid pillars, as in a finite element model. Schematic only, not data.</desc><defs><marker id="nfa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#28644F"/></marker></defs><path d="M20 240 H190" stroke="#28644F" stroke-width="1.5"/><rect x="30" y="200" width="8" height="40" rx="3" fill="#28644F"/><rect x="50" y="200" width="8" height="40" rx="3" fill="#28644F"/><rect x="70" y="200" width="8" height="40" rx="3" fill="#28644F"/><rect x="90" y="200" width="8" height="40" rx="3" fill="#28644F"/><rect x="110" y="200" width="8" height="40" rx="3" fill="#28644F"/><rect x="130" y="200" width="8" height="40" rx="3" fill="#28644F"/><rect x="150" y="200" width="8" height="40" rx="3" fill="#28644F"/><rect x="170" y="200" width="8" height="40" rx="3" fill="#28644F"/><text x="20" y="30" class="t-strong">A</text><text x="36" y="30">nucleus on 2 µm pillars</text><path d="M42 200 C42 105 168 105 168 200 Q161.0 206 154 200 Q144.0 206 134 200 Q124.0 206 114 200 Q104.0 206 94 200 Q84.0 206 74 200 Q64.0 206 54 200 Q48.0 206 42 200 Z" fill="#D5E3DA" stroke="#123D32" stroke-width="1.5"/><path class="s-thin" d="M80 204 L72 262"/><text x="20" y="268">nucleus bends</text><text x="20" y="282">between pillars</text><path d="M215 240 H385" stroke="#28644F" stroke-width="1.5"/><rect x="225" y="200" width="8" height="40" rx="3" fill="#28644F"/><rect x="245" y="200" width="8" height="40" rx="3" fill="#28644F"/><rect x="265" y="200" width="8" height="40" rx="3" fill="#28644F"/><rect x="285" y="200" width="8" height="40" rx="3" fill="#28644F"/><rect x="305" y="200" width="8" height="40" rx="3" fill="#28644F"/><rect x="325" y="200" width="8" height="40" rx="3" fill="#28644F"/><rect x="345" y="200" width="8" height="40" rx="3" fill="#28644F"/><rect x="365" y="200" width="8" height="40" rx="3" fill="#28644F"/><text x="215" y="30" class="t-strong">B</text><text x="231" y="30">conditions varied</text><path d="M237 200 C237 120 363 120 363 200 Q356.0 214 349 200 Q339.0 214 329 200 Q319.0 214 309 200 Q299.0 214 289 200 Q279.0 214 269 200 Q259.0 214 249 200 Q243.0 214 237 200 Z" fill="#D5E3DA" stroke="#123D32" stroke-width="1.5"/><path d="M265 50 V92" stroke="#123D32" stroke-width="1.5" marker-end="url(#nfa)"/><path d="M300 50 V92" stroke="#123D32" stroke-width="1.5" marker-end="url(#nfa)"/><path d="M335 50 V92" stroke="#123D32" stroke-width="1.5" marker-end="url(#nfa)"/><text x="255" y="46">force</text><circle cx="365" cy="60" r="4" fill="none" stroke="#28644F" stroke-width="1.2"/><circle cx="377" cy="78" r="4" fill="none" stroke="#28644F" stroke-width="1.2"/><circle cx="357" cy="88" r="4" fill="none" stroke="#28644F" stroke-width="1.2"/><text x="337" y="46">tBHP</text><text x="215" y="268">centrifugation speed</text><text x="215" y="282">and oxidative stress</text><path d="M410 240 H580" stroke="#28644F" stroke-width="1.5"/><rect x="420" y="200" width="8" height="40" rx="3" fill="#28644F"/><rect x="440" y="200" width="8" height="40" rx="3" fill="#28644F"/><rect x="460" y="200" width="8" height="40" rx="3" fill="#28644F"/><rect x="480" y="200" width="8" height="40" rx="3" fill="#28644F"/><rect x="500" y="200" width="8" height="40" rx="3" fill="#28644F"/><rect x="520" y="200" width="8" height="40" rx="3" fill="#28644F"/><rect x="540" y="200" width="8" height="40" rx="3" fill="#28644F"/><rect x="560" y="200" width="8" height="40" rx="3" fill="#28644F"/><text x="410" y="30" class="t-strong">C</text><text x="426" y="30">model (in progress)</text><clipPath id="nfc"><path d="M432 200 C432 105 558 105 558 200 Q551.0 214 544 200 Q534.0 214 524 200 Q514.0 214 504 200 Q494.0 214 484 200 Q474.0 214 464 200 Q454.0 214 444 200 Q438.0 214 432 200 Z"/></clipPath><path d="M432 200 C432 105 558 105 558 200 Q551.0 214 544 200 Q534.0 214 524 200 Q514.0 214 504 200 Q494.0 214 484 200 Q474.0 214 464 200 Q454.0 214 444 200 Q438.0 214 432 200 Z" fill="#E8EFE9" stroke="#123D32" stroke-width="1.5"/><g clip-path="url(#nfc)" stroke="#87A99A" stroke-width=".8"><path d="M420 80 L380 240"/><path d="M380 80 L420 240"/><path d="M432 80 L392 240"/><path d="M392 80 L432 240"/><path d="M444 80 L404 240"/><path d="M404 80 L444 240"/><path d="M456 80 L416 240"/><path d="M416 80 L456 240"/><path d="M468 80 L428 240"/><path d="M428 80 L468 240"/><path d="M480 80 L440 240"/><path d="M440 80 L480 240"/><path d="M492 80 L452 240"/><path d="M452 80 L492 240"/><path d="M504 80 L464 240"/><path d="M464 80 L504 240"/><path d="M516 80 L476 240"/><path d="M476 80 L516 240"/><path d="M528 80 L488 240"/><path d="M488 80 L528 240"/><path d="M540 80 L500 240"/><path d="M500 80 L540 240"/><path d="M552 80 L512 240"/><path d="M512 80 L552 240"/><path d="M564 80 L524 240"/><path d="M524 80 L564 240"/><path d="M576 80 L536 240"/><path d="M536 80 L576 240"/><path d="M410 110 H580"/><path d="M410 124 H580"/><path d="M410 138 H580"/><path d="M410 152 H580"/><path d="M410 166 H580"/><path d="M410 180 H580"/><path d="M410 194 H580"/><path d="M410 208 H580"/><path d="M410 222 H580"/></g><path d="M432 200 C432 105 558 105 558 200 Q551.0 214 544 200 Q534.0 214 524 200 Q514.0 214 504 200 Q494.0 214 484 200 Q474.0 214 464 200 Q454.0 214 444 200 Q438.0 214 432 200 Z" fill="none" stroke="#123D32" stroke-width="1.5"/><text x="410" y="268">elastic body on</text><text x="410" y="282">rigid pillars</text><text x="590" y="292" text-anchor="end" class="t-strong" font-size="11">SCHEMATIC</text></svg></div>
+      <figcaption><span class="label">Fig. 1</span>A cartoon of the concept, drawn for this site. It is not a microscope image and shows no measured result. Sizes are not to scale.</figcaption>
+    </figure>
+
+    <div class="prose">
+      <div class="mine-box">
+        <span class="label">What I&rsquo;m doing</span>
+        <ul>
+          <li>Analysing confocal fluorescence images of RPE-1 cell nuclei on <strong>2&nbsp;&micro;m</strong> nanopillars.</li>
+          <li>Quantifying how nuclear deformation changes with centrifugation speed and with oxidative stress (tBHP).</li>
+          <li>Building a model of the nucleus deforming on the pillars in COMSOL Multiphysics.</li>
+        </ul>
+      </div>
+
+      <h2>Link to the scaffold project</h2>
+      <p>It is the same chain I followed with scaffolds at CSIR-NCL, at a much smaller scale. First get reliable measurements out of images. Then use them in a physical model. Here the images are of cells, and the model has to describe soft, living material.</p>
+
+      <p class="muted">The project started in November 2026. I&rsquo;ll add measurements and model results here once they&rsquo;ve been checked.</p>
+    </div>
+
+    <nav class="next-prev" aria-label="More projects">
+      <a href="micro-ct-scaffolds.html">&larr; Previous: scaffolds from micro-CT</a>
+      <a href="minitlc.html">Next: MiniTLC &rarr;</a>
+    </nav>
+  </div>
+</article>
+</main>
+<footer class="site-foot"><div class="wrap"><div class="foot-id"><img src="../assets/img/krad.svg" alt="KRAD." width="58" height="16"><p>&copy; 2026 Krishna Advani. Drawings marked &ldquo;schematic&rdquo; explain a method. They are not data.</p></div><ul><li><a href="mailto:KRISHNAS003@e.ntu.edu.sg">Email</a></li><li><a href="https://www.linkedin.com/in/krishna-advani-7759a2257" rel="me">LinkedIn</a></li><li><a href="https://github.com/krishnaadvani" rel="me">GitHub</a></li><li><a href="../cv.html">CV</a></li></ul></div></footer>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>
